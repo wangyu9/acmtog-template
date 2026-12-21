@@ -34,6 +34,7 @@
 %TC:envir comment 0 0
 %%
 %% The tagged file should start with the metadata commands.
+\ifdefined\DocumentMetadata
 \DocumentMetadata{
  pdfversion=2.0,pdfstandard=ua-2,
  testphase=latest,
@@ -41,6 +42,7 @@
  tagging-setup={math/setup=mathml-SE},
  lang = en
  }
+\fi
 %% The first command in your LaTeX source after \MetaData
 %% command.
 %%
@@ -52,6 +54,9 @@
 %% for your publication.
 %%
 %%
+\makeatletter
+\def\input@path{{./acmart/}{./latex/acmart/}}
+\makeatother
 \documentclass[acmtog]{acmart}
 %%
 %% \BibTeX command to typeset BibTeX logo in the docs
@@ -614,8 +619,7 @@ in the example below.
 \begin{figure}[h]
   \centering
  \includegraphics[width=\linewidth,
- alt={A woman and a girl in white dresses sit in
- an open car.}]{sample-franklin}
+ alt={Placeholder blank image.}]{example-image-empty}
   \caption{1907 Franklin Model D roadster. Photograph by Harris \&
     Ewing, Inc. [Public domain], via Wikimedia
     Commons. (\url{https://goo.gl/VLCRBB}).}
@@ -807,7 +811,11 @@ in this statement.
 %%
 %% The next two lines define the bibliography style to be used, and
 %% the bibliography file.
-\bibliographystyle{ACM-Reference-Format}
+\IfFileExists{./acmart/ACM-Reference-Format.bst}
+  {\bibliographystyle{./acmart/ACM-Reference-Format}}
+  {\IfFileExists{./latex/acmart/ACM-Reference-Format.bst}
+    {\bibliographystyle{./latex/acmart/ACM-Reference-Format}}
+    {\bibliographystyle{ACM-Reference-Format}}}
 \bibliography{sample-base}
 
 

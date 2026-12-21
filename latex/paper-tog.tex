@@ -1,0 +1,51 @@
+% \DocumentMetadata{...} must come before \documentclass[...]{...}
+\ifdefined\DocumentMetadata
+\DocumentMetadata{
+ pdfversion=2.0,pdfstandard=ua-2,
+ testphase=latest,
+ tagging=on,
+ tagging-setup={math/setup=mathml-SE},
+ lang = en
+ }
+\fi
+
+\makeatletter
+\def\input@path{{./acmart/}{./latex/acmart/}}
+\makeatother
+\documentclass[acmtog]{acmart}
+
+\input{header-tog.tex}
+
+\input{sample-abstract.tex}
+
+%%
+%% This command processes the author and affiliation and title
+%% information and builds the first part of the formatted document.
+\maketitle
+
+\input{sample-body.tex}
+
+%\section{Introduction}
+%This is the intro. 
+
+%%
+%% The next two lines define the bibliography style to be used, and
+%% the bibliography file.
+\IfFileExists{./acmart/ACM-Reference-Format.bst}
+  {\bibliographystyle{./acmart/ACM-Reference-Format}}
+  {\IfFileExists{./latex/acmart/ACM-Reference-Format.bst}
+    {\bibliographystyle{./latex/acmart/ACM-Reference-Format}}
+    {\bibliographystyle{ACM-Reference-Format}}}
+
+\bibliography{sample-base}
+
+%%
+%% If your work has an appendix, this is the place to put it.
+\appendix
+
+\input{sample-appendix.tex}
+
+\end{document}
+\endinput
+%%
+%% End of file `acmtog.tex'.
