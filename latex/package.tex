@@ -1,0 +1,73 @@
+
+
+\usepackage{amssymb,amsxtra}
+
+\usepackage{nicefrac}
+
+\usepackage{tikz}
+
+% \usepackage{bbding}
+
+\usepackage{pgfplotstable}
+\pgfplotsset{compat=1.9}% supress warning
+
+
+\usepackage{listings}
+
+\usepackage{pgfmath}
+
+\usepackage{tcolorbox}
+
+
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\lstdefinestyle{mycodestyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2
+}
+
+\lstset{style=mycodestyle}
+
+\usepackage{enumitem} % the enumerate package overrides enumitem (loaded by cvpr.sty) and breaks [key=value] options
+
+% https://tex.stackexchange.com/questions/8625/force-figure-placement-in-text
+% this is for [H]
+% \usepackage{float}
+
+% https://latex.org/forum/viewtopic.php?t=32849
+\usepackage{breqn}
+
+
+
+% https://tex.stackexchange.com/questions/448121/how-to-insert-curly-bracket-in-multirow-table
+% \usepackage{nicematrix}
+
+
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{wrapfig}
+% \usepackage{algorithmic}
+
+% https://tex.stackexchange.com/questions/99615/backref-package-for-page-reference
+
+
+% https://tex.stackexchange.com/questions/13696/crossing-out-sentences
+\usepackage[normalem]{ulem} % either use this (simple) or
+% \usepackage{soul} % use this (many fancier options)

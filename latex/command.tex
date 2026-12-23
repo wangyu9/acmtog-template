@@ -1,0 +1,199 @@
+\input{command_core}
+
+\newcommand{\fig}{fig/}
+
+% %\usepackage[svgnames]{xcolor}
+% \usepackage{mdframed}
+
+% %\colorlet{example}{Salmon}
+% %\colorlet{exampletext}{Blue}
+
+% \newenvironment{remove}
+%   {
+%      \raggedright
+%      %\color{exampletext}
+%      \textbf{Example: }%
+%   }{}{remove}
+
+\usepackage{framed}
+\usepackage{color}
+\definecolor{gray}{gray}{0.7}
+
+
+
+
+
+
+
+\newcommand{\yu}[1]{{\bf\textcolor[rgb]{0.2,0.8,0.2}{Yu: #1}}}
+
+\iffalse
+\newcommand{\new}[1]{{\textcolor[rgb]{0.2,0.2,0.8}{#1}}}
+\else
+\newcommand{\new}[1]{{{#1}}}
+\fi
+
+
+\newcommand{\justin}[1]{{\bf\textcolor[rgb]{0.8,0.2,0.2}{Justin: #1}}}
+
+%\newcommand{\todo}[1]{{\bf\textcolor[rgb]{0.8,0.2,0.8}{TODO: #1}}}
+
+
+%\newtheorem{theorem}{Theorem}
+%\newtheorem{lemma}[theorem]{Lemma}
+%\newtheorem{proposition}[theorem]{Proposition}
+%\newtheorem{corollary}[theorem]{Corollary}
+%\newtheorem{assumption}{Assumption}
+%\newtheorem{remark}{Remark}
+
+
+\newcommand{\PSteklov}[0]{{{Dirichlet-to-Neumann}}}
+
+% \newcommand{\PSteklov}[0]{{{Poincar\'e--Steklov}}}
+
+%\newcommand{\PSteklov}[0]{{{Poincar\'e--Steklov}}}
+
+\newcommand{\PS}[0]{\PSteklov{ }}
+
+\newcommand{\revs}[1]{\textsc{rev}({#1})}
+
+
+\usepackage{comment}
+
+\iffalse
+%\iftrue
+\newenvironment{working}
+  {\par\medskip
+   \color{orange}%
+   %\text{Tests in the box are under construction.}
+   \textbf{}\ignorespaces}
+ {\medskip}
+\else
+\excludecomment{working}
+\fi
+
+
+\iffalse
+\newenvironment{removed}
+  {\par\medskip
+%   \color{orange}%
+   \begin{framed}
+   \text{Tests in the box are under construction.}
+   \textbf{}\ignorespaces}
+ {\end{framed}
+  \medskip}
+\else
+\excludecomment{removed}
+\fi
+
+
+%\renewcommand{\todo}[1]{}
+
+
+
+% \definecolor{lbluecircle}{RGB}{100, 100, 150}
+% \definecolor{bluecircle}{RGB}{50, 50, 180}
+% \definecolor{lredcircle}{RGB}{150, 100, 100}
+% \definecolor{redcircle}{RGB}{180, 50, 50}
+
+% \definecolor{greencircle}{RGB}{50, 200, 50}
+
+% \definecolor{grayline}{RGB}{0, 0, 0}
+% \definecolor{dgreencircle}{RGB}{60, 130, 60}
+% \definecolor{lgreencircle}{RGB}{150, 200, 150}
+
+
+\definecolor{bluecircle}{RGB}{100, 100, 150}
+\definecolor{lbluecircle}{RGB}{50, 50, 180}
+\definecolor{redcircle}{RGB}{150, 100, 100}
+\definecolor{lredcircle}{RGB}{180, 50, 50}
+
+\definecolor{greencircle}{RGB}{200, 200, 50}
+
+%\definecolor{greencircle}{RGB}{100, 50, 100}
+
+\definecolor{grayline}{RGB}{0, 0, 0}
+\definecolor{lgreencircle}{RGB}{60, 130, 60}
+\definecolor{dgreencircle}{RGB}{50, 200, 50}
+
+
+\newcommand{\cR}{\textcolor{lredcircle}{\bf r}}
+\newcommand{\cT}{\textcolor{lbluecircle}{\bf t}}
+\newcommand{\cA}{\textcolor{redcircle}{\bf a}}
+\newcommand{\cB}{\textcolor{bluecircle}{\bf b}}
+\newcommand{\cS}{\textcolor{lgreencircle}{\bf s}}
+
+\newcommand{\cF}{\textcolor{greencircle}{\bf f}}
+\newcommand{\cE}{\textcolor{dgreencircle}{\bf e}}
+
+\newcommand{\cC}{\textcolor{redcircle}{\bf c}}
+\newcommand{\cD}{\textcolor{bluecircle}{\bf d}}
+
+\newcommand{\cU}{\textcolor{red}{\bf u}}
+\newcommand{\cV}{\textcolor{blue}{\bf v}}
+\newcommand{\cW}{\textcolor{orange}{\bf w}}
+\newcommand{\cM}{\textcolor{yellow}{\bf m}}
+\newcommand{\cN}{\textcolor{green}{\bf n}}
+
+\newcommand{\CVPRS}[1]{{#1}}
+
+\newcommand{\ICMLS}[1]{{#1}}
+
+\newcommand{\myparagraph}[1]{{\bf {#1}}}
+
+
+
+\newcommand{\sA}{\textcolor{orange}{\boldsymbol{\alpha}}}
+\newcommand{\sB}{\textcolor{dgreencircle}{\boldsymbol{\beta}}}
+\newcommand{\sC}{\textcolor{greencircle}{\boldsymbol{\gamma}}}
+\newcommand{\sD}{\textcolor{dgreencircle}{\boldsymbol{\delta}}}
+\newcommand{\sE}{\textcolor{redcircle}{\boldsymbol{\epsilon}}}
+
+
+\newcommand{\sU}{\textcolor{dgreencircle}{\boldsymbol{\kappa}}}
+\newcommand{\sV}{\textcolor{blue}{\boldsymbol{\lambda}}}
+\newcommand{\sW}{\textcolor{dgreencircle}{\boldsymbol{\mu}}}
+\newcommand{\sX}{\textcolor{greencircle}{\boldsymbol{\nu}}}
+\newcommand{\sY}{\textcolor{green}{\boldsymbol{\xi}}}
+
+\newcommand{\hsA}{\hat{\sA}}
+\newcommand{\hsB}{\hat{\sB}}
+\newcommand{\hsC}{\hat{\sC}}
+\newcommand{\hsD}{\hat{\sD}}
+\newcommand{\hsE}{\hat{\sE}}
+
+\newcommand{\hsU}{\hat{\sU}}
+\newcommand{\hsV}{\hat{\sV}}
+\newcommand{\hsW}{\hat{\sW}}
+\newcommand{\hsX}{\hat{\sX}}
+
+\newcommand{\iB}{\textcolor{lredcircle}{\boldsymbol{\eta}}}
+\newcommand{\iI}{\textcolor{redcircle}{\boldsymbol{\omega}}}
+
+\newcommand{\numeratenodes}{} 
+\newcommand{\numeratematrix}{}
+\newcommand{\numeratenodesP}{} 
+\newcommand{\numeratenodesQ}{} 
+\newcommand{\numeratenodesD}{} 
+
+\newcommand{\ppgets}{\stackrel{\mathcal{P}}{:\gets}}
+
+
+%% 
+
+% https://mylatexnotes.wordpress.com/2017/07/31/text-x-mark-to-match-checkmark/ 
+\newcommand{\good}{\textcolor{green}{\bf{\checkmark}}}
+
+\usepackage{pifont}
+% \newcommand{\cmark}{\ding{51}}%
+\newcommand{\xmark}{\ding{55}}%
+
+\newcommand{\bad}{\textcolor{red}{\bf{\xmark}}}
+% https://blog.csdn.net/m0_61899108/article/details/126585359
+% \newcommand{\bad}{\textcolor{red}{\bf {x}}}
+%\newcommand{\good}{\textcolor{green}{\bf{\CheckmarkBold}}}
+%\newcommand{\bad}{\textcolor{red}{\XSolidBold}}
+%
+
+% name of our factorization (batched hierarchical interpolative decomposition), a variant of HIF [ho2016hierarchical]
+\newcommand{\ours}{BHID}
